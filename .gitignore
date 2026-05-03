@@ -1,0 +1,18 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data files (the script downloads this automatically)
+delaney-processed.csv
+
+# Virtual environments
+venv/
+env/
+ENV/
+.env
+
+# IDEs and Editors
+.vscode/
+.idea/
+*.swp

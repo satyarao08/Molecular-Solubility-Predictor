@@ -1,0 +1,7 @@
+torch
+torch-geometric
+rdkit
+matplotlib
+pandas
+numpy
+
